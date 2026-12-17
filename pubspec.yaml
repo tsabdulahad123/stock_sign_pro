@@ -1,0 +1,27 @@
+name: syncable_audit
+description: Stocksyn Pro - Offline-first barcode inventory audit app with Firebase Authentication and Cloud Firestore sync using MVC/GetX.
+publish_to: "none"
+version: 1.0.0+1
+
+environment:
+  sdk: ">=3.5.0 <4.0.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+  get: ^4.6.6                     # MVC / GetX state management & navigation
+  firebase_core: ^3.12.1          # Firebase initialization
+  firebase_auth: ^5.5.1           # Email/Password auth, verification & password reset
+  cloud_firestore: ^5.6.5         # Cloud Firestore user profile & audit items sync
+  mobile_scanner: ^5.2.3          # Camera barcode scanning + torch
+  shared_preferences: ^2.3.2      # Local offline storage (user session/profile, scans, settings)
+  connectivity_plus: ^6.0.5       # Network connectivity detection
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^5.0.0
+  image: ^4.3.0
+
+flutter:
+  uses-material-design: true
